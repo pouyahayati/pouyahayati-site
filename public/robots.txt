@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /downloads/
+Disallow: /private/
 
 Sitemap: https://pouyahayati.com/sitemap.xml
